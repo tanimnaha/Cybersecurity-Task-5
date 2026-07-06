@@ -1,0 +1,24 @@
+Task 5: Capture and Analyze Network Traffic Using Wireshark
+
+Objective:
+To capture live network traffic and analyze common network protocols.
+
+Tools Used:
+- Wireshark
+- macOS
+- Wi-Fi
+
+Protocols Observed:
+1. DNS
+2. TCP
+3. QUIC
+
+Procedure:
+1. Started packet capture on the Wi-Fi interface.
+2. Generated network traffic by browsing websites.
+3. Stopped the capture and saved it as task5_capture.pcapng.
+4. Applied protocol filters (dns, tcp, quic).
+5. Captured screenshots of each filtered protocol.
+
+Conclusion:
+Successfully captured and analyzed live network traffic using Wireshark. DNS, TCP, and QUIC packets were identified and examined.
